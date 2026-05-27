@@ -1,0 +1,13 @@
+﻿ScheduleId,CourseId,DayOfWeek,TimeSlot,Room
+SCH001,C001,Monday,18:00-20:00,Room A
+SCH002,C001,Thursday,18:00-20:00,Room A
+SCH003,C002,Wednesday,18:00-20:00,Room B
+SCH004,C002,Saturday,08:00-10:00,Room B
+SCH005,C003,Tuesday,18:00-20:00,Room C
+SCH006,C003,Friday,18:00-20:00,Room C
+SCH007,C004,Sunday,08:00-10:00,Room A
+SCH008,C005,Monday,20:00-22:00,Room B
+SCH009,C006,Tuesday,20:00-22:00,Room D
+SCH010,C007,Saturday,09:00-11:00,Kids Room
+SCH011,C008,Thursday,20:00-22:00,Room E
+SCH012,C008,Sunday,14:00-16:00,Room E

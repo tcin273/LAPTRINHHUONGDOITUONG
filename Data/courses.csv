@@ -1,0 +1,9 @@
+﻿CourseId,CourseName,Fee,Duration,TeacherId,StudentIds
+C001,IELTS Foundation,3500000,3 months,T001,S001;S002;S007
+C002,TOEIC 650+,2500000,2 months,T002,S002;S004;S012
+C003,English Communication,2000000,2 months,T003,S003;S008;S012
+C004,IELTS Writing,3200000,2 months,T001,S001;S009
+C005,TOEIC Listening,1800000,6 weeks,T002,S004;S010
+C006,Basic Grammar,1500000,6 weeks,T004,S005;S008
+C007,Kids English,2200000,3 months,T005,S006;S011
+C008,Business English,2800000,2 months,GV-01,S007;S010

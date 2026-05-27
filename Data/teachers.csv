@@ -1,0 +1,7 @@
+﻿Id,FullName,Phone,Email,Specialization,SalaryPerSession,TotalTeachingSessions
+T001,Phạm Thu Hà,0911111111,ha@example.com,IELTS,500000,28
+T002,Nguyễn Quốc Huy,0922222222,huy@example.com,TOEIC,450000,24
+T003,Võ Minh Tuấn,0933333333,tuan@example.com,Communication,380000,22
+T004,Đặng Mai Linh,0944444444,linh@example.com,Grammar,350000,20
+T005,Hoàng Kim Chi,0955555555,chi@example.com,Kids English,320000,18
+GV-01,Pham Van Anh,0234533245,upin@gmail.com,English,500000,12
